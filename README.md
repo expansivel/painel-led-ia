@@ -1,27 +1,17 @@
-# Painel de LED Inteligente com IA
+# Painel LED IA - Paranavai
 
-Cliente cria propaganda pelo celular e envia direto para o painel de LED P10/P5 via ESP32 + Flutter.
+Painel de LED inteligente controlado por ESP32, criado em Paranavai - PR.
 
-## O Problema
-Dono de comércio pequeno quer anunciar na frente da loja, mas painel de LED tradicional é caro, difícil de atualizar e precisa de técnico toda vez que muda a promoção.
+## Como funciona
+O ESP32 cria uma rede WiFi chamada PAINEL-LED-IA.
+Voce conecta o celular nessa rede e abre o painel para trocar a mensagem.
 
-## A Solução
-Um painel de LED barato, controlado por um app no celular, com IA que cria a propaganda sozinha.
+## Rede WiFi
+- Nome: PAINEL-LED-IA
+- Senha: 12345678
 
-O cliente digita: "promoção de lanche hoje"
-A IA cria: "HOJE: LANCHE + REFRI R$ 19,90"
-E envia na hora para o painel.
-
-## Como Funciona
-App Flutter -> Wi-Fi -> ESP32 -> Painel P10/P5
-
-## Tecnologias
-- ESP32 + Painel P10
-- Flutter (App Android)
-- IA para gerar textos de propaganda
-
-## Status
-🚧 Em desenvolvimento - Protótipo 1 em construção
+## Arquivos
+- firmware/esp32_painel.ino - Codigo principal do painel
 
 ## Autor
-Estudante de Engenharia de Software - 8º período
+Projeto criado por expansivel em Paranavai, Parana, Brasil.
