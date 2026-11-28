@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Estudo</title>
+<style>
+body{font-family:Arial;background:#f0f0f0;padding:15px}
+.card{background:white;border-radius:12px;padding:15px;margin-bottom:15px}
+.painel{background:black;color:red;font-weight:bold;font-size:22px;text-align:center;padding:15px;border-radius:8px;overflow:hidden;white-space:nowrap}
+.painel span{display:inline-block;animation:rolar 6s linear infinite}
+@keyframes rolar{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+button{background:#25D366;color:white;border:none;padding:12px;width:100%;border-radius:8px;font-size:16px;margin-top:10px}
+input{width:95%;padding:12px;font-size:16px;border-radius:8px;border:1px solid #ccc}
+</style>
+</head>
+<body>
+<h1 style="text-align:center">🧠 Meu Estudo - Painel LED IA</h1>
+<p style="text-align:center">Explicado como pra uma criança de 10 anos</p>
+
+<div class="card"><h2>🗺️ 1. Arquitetura = Planta da Casa</h2><p>Antes de construir, desenha onde vai cada coisa.</p><p><b>Celular ➡️ WiFi ➡️ ESP32 ➡️ Painel LED</b></p></div>
+
+<div class="card"><h2>🚪 2. Gateway = Porteiro</h2><p>Ele deixa entrar quem tem a senha.</p><p>WiFi: PAINEL-LED-IA<br>Senha: 12345678</p></div>
+
+<div class="card"><h2>👨‍🍳 3. Serviço = Cozinheiro</h2><p>O ESP32 é o cozinheiro. Recebe mensagem e mostra.</p></div>
+
+<div class="card"><h2>🍽️ 4. Fila = Fila da Merenda</h2><p>Um por vez, na ordem. Ninguém perde a vez.</p></div>
+
+<div class="card"><h2>👖 5. Cache = Bolso da Calça</h2><p>Guarda a última mensagem pra não ficar com a tela apagada.</p></div>
+
+<div class="card"><h2>🧩 6. Debugar = Achar o Lego Errado</h2><p>Mudou, testou, arrumou. Isso é debugar.</p></div>
+
+<div class="card"><h2>📺 TESTE AO VIVO</h2><div class="painel"><span id="texto">BEM VINDO A PARANAVAI</span></div><br><input id="msg" placeholder="Digite sua mensagem"><button onclick="mudar()">ENVIAR PRO PAINEL</button></div>
+
+<div class="card"><h2>📅 Roteiro 10 min no serviço</h2><p>⬜ Dia 1 - Porteiro: Muda o nome do WiFi</p><p>⬜ Dia 2 - Cozinheiro: Muda a cor de red pra green</p><p>⬜ Dia 3 - Fila: Manda 2 mensagens</p><p>⬜ Dia 4 - Cache: Fecha e abre, qual voltou?</p><p>⬜ Dia 5 - Arquiteto: Desenha no papel</p><p><b>Regra:</b> Mudou 1 coisa? Testa na hora.</p></div>
+
+<script>
+function mudar(){
+let nova=document.getElementById('msg').value;
+if(nova==="") nova="BEM VINDO A PARANAVAI";
+let el=document.getElementById('texto');
+el.style.animation='none'; el.offsetHeight;
+el.textContent=nova; el.style.animation=null;
+}
+</script>
+</body>
+</html>
